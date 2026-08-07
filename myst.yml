@@ -1,0 +1,10 @@
+version: 1
+project:
+  title: myst cwd repro
+  toc:
+    - file: notebooks/files.md
+site:
+  options:
+    folders: true
+  template: book-theme
+  title: myst cwd repro
